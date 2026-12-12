@@ -10,17 +10,17 @@ Aplicación desarrollada en Java que determina el tipo de beca universitaria má
 
 ## 2. Organización del equipo
 
-### Pareja encargada de la implementación
+### Pareja encargada de la implementación (P2)
 - María Ramos Campaya.
 - Adriana Rodríguez Delgado.
 
-### Pareja encargada del trabajo teórico
-- Pendiente de completar.
-- Pendiente de completar.
+### Pareja encargada del trabajo teórico (P1)
+- Pendiente de completar nombre y apellidos.
+- Pendiente de completar nombre y apellidos.
 
-### Pareja encargada de las pruebas de laboratorio
-- Pendiente de completar.
-- Pendiente de completar.
+### Pareja encargada de las pruebas de laboratorio (P3)
+- Pendiente de completar nombre y apellidos.
+- Pendiente de completar nombre y apellidos.
 
 ## 3. Estructura del proyecto
 
@@ -76,4 +76,10 @@ Ejecutar el programa:
 
 La implementación del programa se encuentra en la rama develop.
 
-Las pruebas unitarias con JUnit y los informes de cobertura se realizarán durante la correspondiente fase de laboratorio.
+Se ha comprobado la compilación correcta del proyecto mediante Maven y se han realizado comprobaciones manuales de los distintos tipos de becas y de la validación de datos.
+
+El diseño teórico de los casos de prueba se documenta mediante un PDF y un fichero CSV complementario.
+
+La implementación de las pruebas unitarias con JUnit se realizará en una rama hotfix por la pareja encargada de las pruebas de laboratorio.
+
+Los informes de ejecución y cobertura se generarán mediante Maven Surefire y JaCoCo, respectivamente, y se incorporarán al repositorio y se enlazarán desde la wiki del proyecto una vez finalizada la fase de laboratorio.
