@@ -11,8 +11,8 @@ Aplicación desarrollada en Java que determina el tipo de beca universitaria má
 ## 2. Organización del equipo
 
 ### Pareja encargada de la implementación
-- Pendiente de completar.
-- Pendiente de completar.
+- María Ramos Campaya.
+- Adriana Rodríguez Delgado.
 
 ### Pareja encargada del trabajo teórico
 - Pendiente de completar.
