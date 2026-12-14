@@ -1,0 +1,3456 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="iso2.testing.p2.PairwiseTest" time="2.398" tests="863" errors="0" skipped="0" failures="0" flakes="0">
+  <properties/>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[1]" classname="iso2.testing.p2.PairwiseTest" time="0.005">
+    <system-out><![CDATA[PW000 | Pairwise | E0
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[2]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW001 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[3]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW002 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[4]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW003 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[5]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW004 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[6]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW005 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[7]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW006 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[8]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW007 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[9]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW008 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[10]" classname="iso2.testing.p2.PairwiseTest" time="0.002">
+    <system-out><![CDATA[PW009 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[11]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW010 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[12]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW011 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[13]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW012 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[14]" classname="iso2.testing.p2.PairwiseTest" time="0.006">
+    <system-out><![CDATA[PW013 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[15]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW014 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[16]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW015 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[17]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW016 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[18]" classname="iso2.testing.p2.PairwiseTest" time="0.002">
+    <system-out><![CDATA[PW017 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[19]" classname="iso2.testing.p2.PairwiseTest" time="0.005">
+    <system-out><![CDATA[PW018 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[20]" classname="iso2.testing.p2.PairwiseTest" time="0.003">
+    <system-out><![CDATA[PW019 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[21]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW020 | Pairwise | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[22]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW021 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[23]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW022 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[24]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW023 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[25]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW024 | Pairwise | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[26]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW025 | Pairwise | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[27]" classname="iso2.testing.p2.PairwiseTest" time="0.002">
+    <system-out><![CDATA[PW026 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[28]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW027 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[29]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW028 | Pairwise | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[30]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW029 | Pairwise | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[31]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW030 | Pairwise | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[32]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW031 | Pairwise | FN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[33]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW032 | Pairwise | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[34]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW033 | Pairwise | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[35]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW034 | Pairwise | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[36]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW035 | Pairwise | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[37]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW036 | Pairwise | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[38]" classname="iso2.testing.p2.PairwiseTest" time="0.002">
+    <system-out><![CDATA[PW037 | Pairwise | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[39]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW038 | Pairwise | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[40]" classname="iso2.testing.p2.PairwiseTest" time="0.011">
+    <system-out><![CDATA[PW039 | Pairwise | RE
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[41]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW040 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[42]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW041 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[43]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW042 | Pairwise | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[44]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW043 | Pairwise | RE
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[45]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW044 | Pairwise | FN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[46]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW045 | Pairwise | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[47]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW046 | Pairwise | RE
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[48]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW047 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[49]" classname="iso2.testing.p2.PairwiseTest" time="0.002">
+    <system-out><![CDATA[PW048 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[50]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW049 | Pairwise | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[51]" classname="iso2.testing.p2.PairwiseTest" time="0.006">
+    <system-out><![CDATA[PW050 | Pairwise | RE
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[52]" classname="iso2.testing.p2.PairwiseTest" time="0.002">
+    <system-out><![CDATA[PW051 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[53]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW052 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[54]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW053 | Pairwise | RE
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[55]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW054 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[56]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW055 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[57]" classname="iso2.testing.p2.PairwiseTest" time="0.002">
+    <system-out><![CDATA[PW056 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[58]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW057 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[59]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW058 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[60]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW059 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[61]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW060 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[62]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW061 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[63]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW062 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[64]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW063 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[65]" classname="iso2.testing.p2.PairwiseTest" time="0.005">
+    <system-out><![CDATA[PW064 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[66]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW065 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[67]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW066 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[68]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW067 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[69]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW068 | Pairwise | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[70]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW069 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[71]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW070 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[72]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW071 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[73]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW072 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[74]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW073 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[75]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW074 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[76]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW075 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[77]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW076 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[78]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW077 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[79]" classname="iso2.testing.p2.PairwiseTest" time="0.002">
+    <system-out><![CDATA[PW078 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[80]" classname="iso2.testing.p2.PairwiseTest" time="0.002">
+    <system-out><![CDATA[PW079 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[81]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW080 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[82]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW081 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[83]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW082 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[84]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW083 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[85]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW084 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[86]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW085 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[87]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW086 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[88]" classname="iso2.testing.p2.PairwiseTest" time="0.002">
+    <system-out><![CDATA[PW087 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[89]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW088 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[90]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW089 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[91]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW090 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[92]" classname="iso2.testing.p2.PairwiseTest" time="0.002">
+    <system-out><![CDATA[PW091 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[93]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW092 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[94]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW093 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[95]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW094 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[96]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW095 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[97]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW096 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[98]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW097 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[99]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW098 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[100]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW099 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[101]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW100 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[102]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW101 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[103]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW102 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[104]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW103 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[105]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW104 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[106]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW105 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[107]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW106 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[108]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW107 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[109]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW108 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[110]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW109 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[111]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW110 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[112]" classname="iso2.testing.p2.PairwiseTest" time="0.002">
+    <system-out><![CDATA[PW111 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[113]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW112 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[114]" classname="iso2.testing.p2.PairwiseTest" time="0.002">
+    <system-out><![CDATA[PW113 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[115]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW114 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[116]" classname="iso2.testing.p2.PairwiseTest" time="0.002">
+    <system-out><![CDATA[PW115 | Pairwise | FN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[117]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW116 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[118]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW117 | Pairwise | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[119]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW118 | Pairwise | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[120]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW119 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[121]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW120 | Pairwise | FN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[122]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW121 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[123]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW122 | Pairwise | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[124]" classname="iso2.testing.p2.PairwiseTest" time="0.046">
+    <system-out><![CDATA[PW123 | Pairwise | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[125]" classname="iso2.testing.p2.PairwiseTest" time="0.041">
+    <system-out><![CDATA[PW124 | Pairwise | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[126]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW125 | Pairwise | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[127]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW126 | Pairwise | FN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[128]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW127 | Pairwise | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[129]" classname="iso2.testing.p2.PairwiseTest" time="0.01">
+    <system-out><![CDATA[PW128 | Pairwise | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[130]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW129 | Pairwise | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[131]" classname="iso2.testing.p2.PairwiseTest" time="0.002">
+    <system-out><![CDATA[PW130 | Pairwise | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[132]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW131 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[133]" classname="iso2.testing.p2.PairwiseTest" time="0.003">
+    <system-out><![CDATA[PW132 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[134]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW133 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[135]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW134 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[136]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW135 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[137]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW136 | Pairwise | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[138]" classname="iso2.testing.p2.PairwiseTest" time="0.002">
+    <system-out><![CDATA[PW137 | Pairwise | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[139]" classname="iso2.testing.p2.PairwiseTest" time="0.002">
+    <system-out><![CDATA[PW138 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[140]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW139 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[141]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW140 | Pairwise | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[142]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW141 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[143]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW142 | Pairwise | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[144]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW143 | Pairwise | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[145]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW144 | Pairwise | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[146]" classname="iso2.testing.p2.PairwiseTest" time="0.002">
+    <system-out><![CDATA[PW145 | Pairwise | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[147]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW146 | Pairwise | FN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[148]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW147 | Pairwise | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[149]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW148 | Pairwise | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[150]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW149 | Pairwise | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[151]" classname="iso2.testing.p2.PairwiseTest" time="0.004">
+    <system-out><![CDATA[PW150 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[152]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW151 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[153]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW152 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[154]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW153 | Pairwise | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[155]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW154 | Pairwise | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[156]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW155 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[157]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW156 | Pairwise | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[158]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW157 | Pairwise | RE
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[159]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW158 | Pairwise | FN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[160]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW159 | Pairwise | RE
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[161]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW160 | Pairwise | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[162]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW161 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[163]" classname="iso2.testing.p2.PairwiseTest" time="0.002">
+    <system-out><![CDATA[PW162 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[164]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW163 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[165]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW164 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[166]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW165 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[167]" classname="iso2.testing.p2.PairwiseTest" time="0.009">
+    <system-out><![CDATA[PW166 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[168]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW167 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[169]" classname="iso2.testing.p2.PairwiseTest" time="0.004">
+    <system-out><![CDATA[PW168 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[170]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW169 | Pairwise | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[171]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW170 | Pairwise | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[172]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW171 | Pairwise | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[173]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW172 | Pairwise | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[174]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW173 | Pairwise | RE
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[175]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW174 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[176]" classname="iso2.testing.p2.PairwiseTest" time="0.014">
+    <system-out><![CDATA[PW175 | Pairwise | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[177]" classname="iso2.testing.p2.PairwiseTest" time="0.004">
+    <system-out><![CDATA[PW176 | Pairwise | FN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[178]" classname="iso2.testing.p2.PairwiseTest" time="0.002">
+    <system-out><![CDATA[PW177 | Pairwise | FN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[179]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW178 | Pairwise | RE
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[180]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW179 | Pairwise | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[181]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW180 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[182]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW181 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[183]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW182 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[184]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW183 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[185]" classname="iso2.testing.p2.PairwiseTest" time="0.003">
+    <system-out><![CDATA[PW184 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[186]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW185 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[187]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW186 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[188]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW187 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[189]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW188 | Pairwise | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[190]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW189 | Pairwise | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[191]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW190 | Pairwise | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[192]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW191 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[193]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW192 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[194]" classname="iso2.testing.p2.PairwiseTest" time="0.007">
+    <system-out><![CDATA[PW193 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[195]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW194 | Pairwise | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[196]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW195 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[197]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW196 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[198]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW197 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[199]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW198 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[200]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW199 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[201]" classname="iso2.testing.p2.PairwiseTest" time="0.002">
+    <system-out><![CDATA[PW200 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[202]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW201 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[203]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW202 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[204]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW203 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[205]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW204 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[206]" classname="iso2.testing.p2.PairwiseTest" time="0.003">
+    <system-out><![CDATA[PW205 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[207]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW206 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[208]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW207 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[209]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW208 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[210]" classname="iso2.testing.p2.PairwiseTest" time="0.005">
+    <system-out><![CDATA[PW209 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[211]" classname="iso2.testing.p2.PairwiseTest" time="0.003">
+    <system-out><![CDATA[PW210 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[212]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW211 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[213]" classname="iso2.testing.p2.PairwiseTest" time="0.002">
+    <system-out><![CDATA[PW212 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[214]" classname="iso2.testing.p2.PairwiseTest" time="0.004">
+    <system-out><![CDATA[PW213 | Pairwise | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[215]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW214 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[216]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW215 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[217]" classname="iso2.testing.p2.PairwiseTest" time="0.008">
+    <system-out><![CDATA[PW216 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[218]" classname="iso2.testing.p2.PairwiseTest" time="0.002">
+    <system-out><![CDATA[PW217 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[219]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW218 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[220]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW219 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[221]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW220 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[222]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW221 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[223]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW222 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[224]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW223 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[225]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW224 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[226]" classname="iso2.testing.p2.PairwiseTest" time="0.004">
+    <system-out><![CDATA[PW225 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[227]" classname="iso2.testing.p2.PairwiseTest" time="0.002">
+    <system-out><![CDATA[PW226 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[228]" classname="iso2.testing.p2.PairwiseTest" time="0.004">
+    <system-out><![CDATA[PW227 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[229]" classname="iso2.testing.p2.PairwiseTest" time="0.002">
+    <system-out><![CDATA[PW228 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[230]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW229 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[231]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW230 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[232]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW231 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[233]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW232 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[234]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW233 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[235]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW234 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[236]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW235 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[237]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW236 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[238]" classname="iso2.testing.p2.PairwiseTest" time="0.005">
+    <system-out><![CDATA[PW237 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[239]" classname="iso2.testing.p2.PairwiseTest" time="0.002">
+    <system-out><![CDATA[PW238 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[240]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW239 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[241]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW240 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[242]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW241 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[243]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW242 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[244]" classname="iso2.testing.p2.PairwiseTest" time="0.003">
+    <system-out><![CDATA[PW243 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[245]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW244 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[246]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW245 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[247]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW246 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[248]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW247 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[249]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW248 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[250]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW249 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[251]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW250 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[252]" classname="iso2.testing.p2.PairwiseTest" time="0.012">
+    <system-out><![CDATA[PW251 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[253]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW252 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[254]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW253 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[255]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW254 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[256]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW255 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[257]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW256 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[258]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW257 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[259]" classname="iso2.testing.p2.PairwiseTest" time="0.002">
+    <system-out><![CDATA[PW258 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[260]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW259 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[261]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW260 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[262]" classname="iso2.testing.p2.PairwiseTest" time="0.002">
+    <system-out><![CDATA[PW261 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[263]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW262 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[264]" classname="iso2.testing.p2.PairwiseTest" time="0.004">
+    <system-out><![CDATA[PW263 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[265]" classname="iso2.testing.p2.PairwiseTest" time="0.002">
+    <system-out><![CDATA[PW264 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[266]" classname="iso2.testing.p2.PairwiseTest" time="0.002">
+    <system-out><![CDATA[PW265 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[267]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW266 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[268]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW267 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[269]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW268 | Pairwise | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[270]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW269 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[271]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW270 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[272]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW271 | Pairwise | FN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[273]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW272 | Pairwise | FN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[274]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW273 | Pairwise | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[275]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW274 | Pairwise | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[276]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW275 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[277]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW276 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[278]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW277 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[279]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW278 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[280]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW279 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[281]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW280 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[282]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW281 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[283]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW282 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[284]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW283 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[285]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW284 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[286]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW285 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[287]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW286 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[288]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW287 | Pairwise | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[289]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW288 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[290]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW289 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[291]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW290 | Pairwise | FN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[292]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW291 | Pairwise | FN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[293]" classname="iso2.testing.p2.PairwiseTest" time="0.002">
+    <system-out><![CDATA[PW292 | Pairwise | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[294]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW293 | Pairwise | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[295]" classname="iso2.testing.p2.PairwiseTest" time="0.011">
+    <system-out><![CDATA[PW294 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[296]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW295 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[297]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW296 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[298]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW297 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[299]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW298 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[300]" classname="iso2.testing.p2.PairwiseTest" time="0.002">
+    <system-out><![CDATA[PW299 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[301]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW300 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[302]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW301 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[303]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW302 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[304]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW303 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[305]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW304 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[306]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW305 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[307]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW306 | Pairwise | RE
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[308]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW307 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[309]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW308 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[310]" classname="iso2.testing.p2.PairwiseTest" time="0.006">
+    <system-out><![CDATA[PW309 | Pairwise | RE
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[311]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW310 | Pairwise | FN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[312]" classname="iso2.testing.p2.PairwiseTest" time="0.002">
+    <system-out><![CDATA[PW311 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[313]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW312 | Pairwise | RE
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[314]" classname="iso2.testing.p2.PairwiseTest" time="0.002">
+    <system-out><![CDATA[PW313 | Pairwise | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[315]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW314 | Pairwise | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[316]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW315 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[317]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW316 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[318]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW317 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[319]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW318 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[320]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW319 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[321]" classname="iso2.testing.p2.PairwiseTest" time="0.003">
+    <system-out><![CDATA[PW320 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[322]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW321 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[323]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW322 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[324]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW323 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[325]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW324 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[326]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW325 | Pairwise | RE
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[327]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW326 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[328]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW327 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[329]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW328 | Pairwise | RE
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[330]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW329 | Pairwise | FN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[331]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW330 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[332]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW331 | Pairwise | RE
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[333]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW332 | Pairwise | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[334]" classname="iso2.testing.p2.PairwiseTest" time="0.002">
+    <system-out><![CDATA[PW333 | Pairwise | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[335]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW334 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[336]" classname="iso2.testing.p2.PairwiseTest" time="0.002">
+    <system-out><![CDATA[PW335 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[337]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW336 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[338]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW337 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[339]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW338 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[340]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW339 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[341]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW340 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[342]" classname="iso2.testing.p2.PairwiseTest" time="0.004">
+    <system-out><![CDATA[PW341 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[343]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW342 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[344]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW343 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[345]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW344 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[346]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW345 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[347]" classname="iso2.testing.p2.PairwiseTest" time="0.004">
+    <system-out><![CDATA[PW346 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[348]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW347 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[349]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW348 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[350]" classname="iso2.testing.p2.PairwiseTest" time="0.006">
+    <system-out><![CDATA[PW349 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[351]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW350 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[352]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW351 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[353]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW352 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[354]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW353 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[355]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW354 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[356]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW355 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[357]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW356 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[358]" classname="iso2.testing.p2.PairwiseTest" time="0.013">
+    <system-out><![CDATA[PW357 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[359]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW358 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[360]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW359 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[361]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW360 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[362]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW361 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[363]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW362 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[364]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW363 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[365]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW364 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[366]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW365 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[367]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW366 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[368]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW367 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[369]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW368 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[370]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW369 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[371]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW370 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[372]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW371 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[373]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW372 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[374]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW373 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[375]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW374 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[376]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW375 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[377]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW376 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[378]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW377 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[379]" classname="iso2.testing.p2.PairwiseTest" time="0.002">
+    <system-out><![CDATA[PW378 | Pairwise | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[380]" classname="iso2.testing.p2.PairwiseTest" time="0.014">
+    <system-out><![CDATA[PW379 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[381]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW380 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[382]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW381 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[383]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW382 | Pairwise | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[384]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW383 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[385]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW384 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[386]" classname="iso2.testing.p2.PairwiseTest" time="0.013">
+    <system-out><![CDATA[PW385 | Pairwise | FN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[387]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW386 | Pairwise | FN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[388]" classname="iso2.testing.p2.PairwiseTest" time="0.003">
+    <system-out><![CDATA[PW387 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[389]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW388 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[390]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW389 | Pairwise | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[391]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW390 | Pairwise | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[392]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW391 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[393]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW392 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[394]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW393 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[395]" classname="iso2.testing.p2.PairwiseTest" time="0.021">
+    <system-out><![CDATA[PW394 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[396]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW395 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[397]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW396 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[398]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW397 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[399]" classname="iso2.testing.p2.PairwiseTest" time="0.004">
+    <system-out><![CDATA[PW398 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[400]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW399 | Pairwise | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[401]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW400 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[402]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW401 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[403]" classname="iso2.testing.p2.PairwiseTest" time="0.006">
+    <system-out><![CDATA[PW402 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[404]" classname="iso2.testing.p2.PairwiseTest" time="0.005">
+    <system-out><![CDATA[PW403 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[405]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW404 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[406]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW405 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[407]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW406 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[408]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW407 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[409]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW408 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[410]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW409 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[411]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW410 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[412]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW411 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[413]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW412 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[414]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW413 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[415]" classname="iso2.testing.p2.PairwiseTest" time="0.002">
+    <system-out><![CDATA[PW414 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[416]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW415 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[417]" classname="iso2.testing.p2.PairwiseTest" time="0.003">
+    <system-out><![CDATA[PW416 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[418]" classname="iso2.testing.p2.PairwiseTest" time="0.016">
+    <system-out><![CDATA[PW417 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[419]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW418 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[420]" classname="iso2.testing.p2.PairwiseTest" time="0.005">
+    <system-out><![CDATA[PW419 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[421]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW420 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[422]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW421 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[423]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW422 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[424]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW423 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[425]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW424 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[426]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW425 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[427]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW426 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[428]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW427 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[429]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW428 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[430]" classname="iso2.testing.p2.PairwiseTest" time="0.002">
+    <system-out><![CDATA[PW429 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[431]" classname="iso2.testing.p2.PairwiseTest" time="0.006">
+    <system-out><![CDATA[PW430 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[432]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW431 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[433]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW432 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[434]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW433 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[435]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW434 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[436]" classname="iso2.testing.p2.PairwiseTest" time="0.004">
+    <system-out><![CDATA[PW435 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[437]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW436 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[438]" classname="iso2.testing.p2.PairwiseTest" time="0.003">
+    <system-out><![CDATA[PW437 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[439]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW438 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[440]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW439 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[441]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW440 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[442]" classname="iso2.testing.p2.PairwiseTest" time="0.014">
+    <system-out><![CDATA[PW441 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[443]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW442 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[444]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW443 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[445]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW444 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[446]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW445 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[447]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW446 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[448]" classname="iso2.testing.p2.PairwiseTest" time="0.011">
+    <system-out><![CDATA[PW447 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[449]" classname="iso2.testing.p2.PairwiseTest" time="0.002">
+    <system-out><![CDATA[PW448 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[450]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW449 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[451]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW450 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[452]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW451 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[453]" classname="iso2.testing.p2.PairwiseTest" time="0.002">
+    <system-out><![CDATA[PW452 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[454]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW453 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[455]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW454 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[456]" classname="iso2.testing.p2.PairwiseTest" time="0.002">
+    <system-out><![CDATA[PW455 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[457]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW456 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[458]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW457 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[459]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW458 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[460]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW459 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[461]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW460 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[462]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW461 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[463]" classname="iso2.testing.p2.PairwiseTest" time="0.002">
+    <system-out><![CDATA[PW462 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[464]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW463 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[465]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW464 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[466]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW465 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[467]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW466 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[468]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW467 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[469]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW468 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[470]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW469 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[471]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW470 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[472]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW471 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[473]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW472 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[474]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW473 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[475]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW474 | Pairwise | E2
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[476]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW475 | Pairwise | E2
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[477]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW476 | Pairwise | E2
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[478]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW477 | Pairwise | E2
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[479]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW478 | Pairwise | E2
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[480]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW479 | Pairwise | E2
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[481]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW480 | Pairwise | E2
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[482]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW481 | Pairwise | E2
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[483]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW482 | Pairwise | E2
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[484]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW483 | Pairwise | E2
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[485]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW484 | Pairwise | E2
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[486]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW485 | Pairwise | E2
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[487]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW486 | Pairwise | E2
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[488]" classname="iso2.testing.p2.PairwiseTest" time="0.014">
+    <system-out><![CDATA[PW487 | Pairwise | E2
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[489]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW488 | Pairwise | E2
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[490]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW489 | Pairwise | E2
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[491]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW490 | Pairwise | E2
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[492]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW491 | Pairwise | E2
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[493]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW492 | Pairwise | E2
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[494]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW493 | Pairwise | E2
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[495]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW494 | Pairwise | E2
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[496]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW495 | Pairwise | E2
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[497]" classname="iso2.testing.p2.PairwiseTest" time="0.003">
+    <system-out><![CDATA[PW496 | Pairwise | E2
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[498]" classname="iso2.testing.p2.PairwiseTest" time="0.002">
+    <system-out><![CDATA[PW497 | Pairwise | E2
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[499]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW498 | Pairwise | E2
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[500]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW499 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[501]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW500 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[502]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW501 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[503]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW502 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[504]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW503 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[505]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW504 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[506]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW505 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[507]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW506 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[508]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW507 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[509]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW508 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[510]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW509 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[511]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW510 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[512]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW511 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[513]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW512 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[514]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW513 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[515]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW514 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[516]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW515 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[517]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW516 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[518]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW517 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[519]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW518 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[520]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW519 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[521]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW520 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[522]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW521 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[523]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW522 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[524]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW523 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[525]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW524 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[526]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW525 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[527]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW526 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[528]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW527 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[529]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW528 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[530]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW529 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[531]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW530 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[532]" classname="iso2.testing.p2.PairwiseTest" time="0.007">
+    <system-out><![CDATA[PW531 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[533]" classname="iso2.testing.p2.PairwiseTest" time="0.011">
+    <system-out><![CDATA[PW532 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[534]" classname="iso2.testing.p2.PairwiseTest" time="0.002">
+    <system-out><![CDATA[PW533 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[535]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW534 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[536]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW535 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[537]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW536 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[538]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW537 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[539]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW538 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[540]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW539 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[541]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW540 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[542]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW541 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[543]" classname="iso2.testing.p2.PairwiseTest" time="0.005">
+    <system-out><![CDATA[PW542 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[544]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW543 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[545]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW544 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[546]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW545 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[547]" classname="iso2.testing.p2.PairwiseTest" time="0.002">
+    <system-out><![CDATA[PW546 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[548]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW547 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[549]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW548 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[550]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW549 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[551]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW550 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[552]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW551 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[553]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW552 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[554]" classname="iso2.testing.p2.PairwiseTest" time="0.002">
+    <system-out><![CDATA[PW553 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[555]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW554 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[556]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW555 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[557]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW556 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[558]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW557 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[559]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW558 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[560]" classname="iso2.testing.p2.PairwiseTest" time="0.006">
+    <system-out><![CDATA[PW559 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[561]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW560 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[562]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW561 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[563]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW562 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[564]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW563 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[565]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW564 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[566]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW565 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[567]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW566 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[568]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW567 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[569]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW568 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[570]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW569 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[571]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW570 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[572]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW571 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[573]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW572 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[574]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW573 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[575]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW574 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[576]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW575 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[577]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW576 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[578]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW577 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[579]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW578 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[580]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW579 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[581]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW580 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[582]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW581 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[583]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW582 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[584]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW583 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[585]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW584 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[586]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW585 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[587]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW586 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[588]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW587 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[589]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW588 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[590]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW589 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[591]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW590 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[592]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW591 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[593]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW592 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[594]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW593 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[595]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW594 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[596]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW595 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[597]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW596 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[598]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW597 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[599]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW598 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[600]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW599 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[601]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW600 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[602]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW601 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[603]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW602 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[604]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW603 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[605]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW604 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[606]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW605 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[607]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW606 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[608]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW607 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[609]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW608 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[610]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW609 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[611]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW610 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[612]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW611 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[613]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW612 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[614]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW613 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[615]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW614 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[616]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW615 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[617]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW616 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[618]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW617 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[619]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW618 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[620]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW619 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[621]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW620 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[622]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW621 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[623]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW622 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[624]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW623 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[625]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW624 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[626]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW625 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[627]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW626 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[628]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW627 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[629]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW628 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[630]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW629 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[631]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW630 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[632]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW631 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[633]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW632 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[634]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW633 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[635]" classname="iso2.testing.p2.PairwiseTest" time="0.004">
+    <system-out><![CDATA[PW634 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[636]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW635 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[637]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW636 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[638]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW637 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[639]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW638 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[640]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW639 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[641]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW640 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[642]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW641 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[643]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW642 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[644]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW643 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[645]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW644 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[646]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW645 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[647]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW646 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[648]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW647 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[649]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW648 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[650]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW649 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[651]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW650 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[652]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW651 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[653]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW652 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[654]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW653 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[655]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW654 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[656]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW655 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[657]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW656 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[658]" classname="iso2.testing.p2.PairwiseTest" time="0.002">
+    <system-out><![CDATA[PW657 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[659]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW658 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[660]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW659 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[661]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW660 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[662]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW661 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[663]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW662 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[664]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW663 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[665]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW664 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[666]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW665 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[667]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW666 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[668]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW667 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[669]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW668 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[670]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW669 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[671]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW670 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[672]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW671 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[673]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW672 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[674]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW673 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[675]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW674 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[676]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW675 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[677]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW676 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[678]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW677 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[679]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW678 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[680]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW679 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[681]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW680 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[682]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW681 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[683]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW682 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[684]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW683 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[685]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW684 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[686]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW685 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[687]" classname="iso2.testing.p2.PairwiseTest" time="0.002">
+    <system-out><![CDATA[PW686 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[688]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW687 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[689]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW688 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[690]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW689 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[691]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW690 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[692]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW691 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[693]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW692 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[694]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW693 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[695]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW694 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[696]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW695 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[697]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW696 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[698]" classname="iso2.testing.p2.PairwiseTest" time="0.002">
+    <system-out><![CDATA[PW697 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[699]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW698 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[700]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW699 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[701]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW700 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[702]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW701 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[703]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW702 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[704]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW703 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[705]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW704 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[706]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW705 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[707]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW706 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[708]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW707 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[709]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW708 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[710]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW709 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[711]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW710 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[712]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW711 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[713]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW712 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[714]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW713 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[715]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW714 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[716]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW715 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[717]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW716 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[718]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW717 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[719]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW718 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[720]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW719 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[721]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW720 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[722]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW721 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[723]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW722 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[724]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW723 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[725]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW724 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[726]" classname="iso2.testing.p2.PairwiseTest" time="0.002">
+    <system-out><![CDATA[PW725 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[727]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW726 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[728]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW727 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[729]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW728 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[730]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW729 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[731]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW730 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[732]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW731 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[733]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW732 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[734]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW733 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[735]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW734 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[736]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW735 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[737]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW736 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[738]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW737 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[739]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW738 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[740]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW739 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[741]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW740 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[742]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW741 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[743]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW742 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[744]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW743 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[745]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW744 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[746]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW745 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[747]" classname="iso2.testing.p2.PairwiseTest" time="0.002">
+    <system-out><![CDATA[PW746 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[748]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW747 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[749]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW748 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[750]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW749 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[751]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW750 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[752]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW751 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[753]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW752 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[754]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW753 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[755]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW754 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[756]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW755 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[757]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW756 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[758]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW757 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[759]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW758 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[760]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW759 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[761]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW760 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[762]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW761 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[763]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW762 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[764]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW763 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[765]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW764 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[766]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW765 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[767]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW766 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[768]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW767 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[769]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW768 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[770]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW769 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[771]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW770 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[772]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW771 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[773]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW772 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[774]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW773 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[775]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW774 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[776]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW775 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[777]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW776 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[778]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW777 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[779]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW778 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[780]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW779 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[781]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW780 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[782]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW781 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[783]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW782 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[784]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW783 | Pairwise | E4
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[785]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW784 | Pairwise | E4
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[786]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW785 | Pairwise | E5
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[787]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW786 | Pairwise | E4
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[788]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW787 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[789]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW788 | Pairwise | E4
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[790]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW789 | Pairwise | E5
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[791]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW790 | Pairwise | E4
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[792]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW791 | Pairwise | E5
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[793]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW792 | Pairwise | E4
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[794]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW793 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[795]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW794 | Pairwise | E4
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[796]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW795 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[797]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW796 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[798]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW797 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[799]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW798 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[800]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW799 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[801]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW800 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[802]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW801 | Pairwise | E2
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[803]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW802 | Pairwise | E2
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[804]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW803 | Pairwise | E2
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[805]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW804 | Pairwise | E2
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[806]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW805 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[807]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW806 | Pairwise | E4
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[808]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW807 | Pairwise | E4
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[809]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW808 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[810]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW809 | Pairwise | E4
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[811]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW810 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[812]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW811 | Pairwise | E5
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[813]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW812 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[814]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW813 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[815]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW814 | Pairwise | E6
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[816]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW815 | Pairwise | E5
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[817]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW816 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[818]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW817 | Pairwise | E4
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[819]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW818 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[820]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW819 | Pairwise | E4
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[821]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW820 | Pairwise | E4
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[822]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW821 | Pairwise | E4
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[823]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW822 | Pairwise | E5
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[824]" classname="iso2.testing.p2.PairwiseTest" time="0.008">
+    <system-out><![CDATA[PW823 | Pairwise | E5
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[825]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW824 | Pairwise | E4
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[826]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW825 | Pairwise | E4
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[827]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW826 | Pairwise | E5
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[828]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW827 | Pairwise | E5
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[829]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW828 | Pairwise | E4
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[830]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW829 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[831]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW830 | Pairwise | E5
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[832]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW831 | Pairwise | E4
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[833]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW832 | Pairwise | E4
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[834]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW833 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[835]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW834 | Pairwise | E5
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[836]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW835 | Pairwise | E4
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[837]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW836 | Pairwise | E5
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[838]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW837 | Pairwise | E4
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[839]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW838 | Pairwise | E4
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[840]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW839 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[841]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW840 | Pairwise | E4
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[842]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW841 | Pairwise | E5
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[843]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW842 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[844]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW843 | Pairwise | E4
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[845]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW844 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[846]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW845 | Pairwise | E4
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[847]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW846 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[848]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW847 | Pairwise | E4
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[849]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW848 | Pairwise | E4
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[850]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW849 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[851]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW850 | Pairwise | E4
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[852]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW851 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[853]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW852 | Pairwise | E4
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[854]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW853 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[855]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW854 | Pairwise | E5
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[856]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW855 | Pairwise | E4
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[857]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW856 | Pairwise | E5
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[858]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW857 | Pairwise | E5
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[859]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW858 | Pairwise | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[860]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW859 | Pairwise | E4
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[861]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW860 | Pairwise | E4
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[862]" classname="iso2.testing.p2.PairwiseTest" time="0.0">
+    <system-out><![CDATA[PW861 | Pairwise | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[863]" classname="iso2.testing.p2.PairwiseTest" time="0.001">
+    <system-out><![CDATA[PW862 | Pairwise | E3
+]]></system-out>
+  </testcase>
+</testsuite>
