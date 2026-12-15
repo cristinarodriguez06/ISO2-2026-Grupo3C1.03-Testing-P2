@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="iso2.testing.p2.EachUseTest" time="0.34" tests="32" errors="0" skipped="0" failures="0" flakes="0">
+  <properties/>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[1]" classname="iso2.testing.p2.EachUseTest" time="0.017">
+    <system-out><![CDATA[EU00 | Each Use | E0
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[2]" classname="iso2.testing.p2.EachUseTest" time="0.015">
+    <system-out><![CDATA[EU01 | Each Use | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[3]" classname="iso2.testing.p2.EachUseTest" time="0.002">
+    <system-out><![CDATA[EU02 | Each Use | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[4]" classname="iso2.testing.p2.EachUseTest" time="0.002">
+    <system-out><![CDATA[EU03 | Each Use | FN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[5]" classname="iso2.testing.p2.EachUseTest" time="0.003">
+    <system-out><![CDATA[EU04 | Each Use | RE
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[6]" classname="iso2.testing.p2.EachUseTest" time="0.002">
+    <system-out><![CDATA[EU05 | Each Use | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[7]" classname="iso2.testing.p2.EachUseTest" time="0.002">
+    <system-out><![CDATA[EU06 | Each Use | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[8]" classname="iso2.testing.p2.EachUseTest" time="0.015">
+    <system-out><![CDATA[EU07 | Each Use | E2
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[9]" classname="iso2.testing.p2.EachUseTest" time="0.003">
+    <system-out><![CDATA[EU08 | Each Use | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[10]" classname="iso2.testing.p2.EachUseTest" time="0.002">
+    <system-out><![CDATA[EU09 | Each Use | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[11]" classname="iso2.testing.p2.EachUseTest" time="0.002">
+    <system-out><![CDATA[EU10 | Each Use | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[12]" classname="iso2.testing.p2.EachUseTest" time="0.002">
+    <system-out><![CDATA[EU11 | Each Use | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[13]" classname="iso2.testing.p2.EachUseTest" time="0.002">
+    <system-out><![CDATA[EU12 | Each Use | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[14]" classname="iso2.testing.p2.EachUseTest" time="0.003">
+    <system-out><![CDATA[EU13 | Each Use | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[15]" classname="iso2.testing.p2.EachUseTest" time="0.003">
+    <system-out><![CDATA[EU14 | Each Use | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[16]" classname="iso2.testing.p2.EachUseTest" time="0.002">
+    <system-out><![CDATA[EU15 | Each Use | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[17]" classname="iso2.testing.p2.EachUseTest" time="0.002">
+    <system-out><![CDATA[EU16 | Each Use | E4
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[18]" classname="iso2.testing.p2.EachUseTest" time="0.002">
+    <system-out><![CDATA[EU17 | Each Use | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[19]" classname="iso2.testing.p2.EachUseTest" time="0.002">
+    <system-out><![CDATA[EU18 | Each Use | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[20]" classname="iso2.testing.p2.EachUseTest" time="0.002">
+    <system-out><![CDATA[EU19 | Each Use | E4
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[21]" classname="iso2.testing.p2.EachUseTest" time="0.002">
+    <system-out><![CDATA[EU20 | Each Use | E4
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[22]" classname="iso2.testing.p2.EachUseTest" time="0.005">
+    <system-out><![CDATA[EU21 | Each Use | E4
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[23]" classname="iso2.testing.p2.EachUseTest" time="0.002">
+    <system-out><![CDATA[EU22 | Each Use | E4
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[24]" classname="iso2.testing.p2.EachUseTest" time="0.004">
+    <system-out><![CDATA[EU23 | Each Use | E4
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[25]" classname="iso2.testing.p2.EachUseTest" time="0.001">
+    <system-out><![CDATA[EU24 | Each Use | E5
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[26]" classname="iso2.testing.p2.EachUseTest" time="0.012">
+    <system-out><![CDATA[EU25 | Each Use | E5
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[27]" classname="iso2.testing.p2.EachUseTest" time="0.009">
+    <system-out><![CDATA[EU26 | Each Use | E5
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[28]" classname="iso2.testing.p2.EachUseTest" time="0.002">
+    <system-out><![CDATA[EU27 | Each Use | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[29]" classname="iso2.testing.p2.EachUseTest" time="0.002">
+    <system-out><![CDATA[EU28 | Each Use | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[30]" classname="iso2.testing.p2.EachUseTest" time="0.002">
+    <system-out><![CDATA[EU29 | Each Use | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[31]" classname="iso2.testing.p2.EachUseTest" time="0.002">
+    <system-out><![CDATA[EU30 | Each Use | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[32]" classname="iso2.testing.p2.EachUseTest" time="0.005">
+    <system-out><![CDATA[EU31 | Each Use | E5
+]]></system-out>
+  </testcase>
+</testsuite>

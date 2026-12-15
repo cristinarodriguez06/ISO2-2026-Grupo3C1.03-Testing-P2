@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="iso2.testing.p2.AppTest" time="0.441" tests="3" errors="0" skipped="0" failures="0" flakes="0">
+  <properties/>
+  <testcase name="informaDeLosDatosRechazadosPorLaValidacion" classname="iso2.testing.p2.AppTest" time="0.238"/>
+  <testcase name="informaDeUnFormatoDeEntradaInvalido" classname="iso2.testing.p2.AppTest" time="0.046"/>
+  <testcase name="muestraLaBecaAsignada" classname="iso2.testing.p2.AppTest" time="0.036"/>
+</testsuite>
