@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="iso2.testing.p2.MaximasCombinacionesTest" time="8.398" tests="2" errors="0" skipped="0" failures="0" flakes="0">
+  <properties/>
+  <testcase name="compruebaTodasLasCombinacionesDeLosValoresSeleccionados" classname="iso2.testing.p2.MaximasCombinacionesTest" time="8.39">
+    <system-out><![CDATA[N-wise: 1844500 combinaciones comprobadas, 223440 admitidas y 1621060 rechazadas.
+Resultados de beca: {EXCELENCIA=42000, RESIDENCIA=10500, FAMILIA_NUMEROSA=14600, INCLUSION=51570, SIN_BECA=104770}
+Códigos de rechazo del constructor: {E1=535500, E2=59500, E3=299880, E4=406980, E5=223440, E6=95760}
+]]></system-out>
+  </testcase>
+  <testcase name="rechazaAlEstudianteNuloComoCasoIndependiente" classname="iso2.testing.p2.MaximasCombinacionesTest" time="0.002">
+    <system-out><![CDATA[Caso independiente del estudiante nulo: E0=1.
+]]></system-out>
+  </testcase>
+</testsuite>

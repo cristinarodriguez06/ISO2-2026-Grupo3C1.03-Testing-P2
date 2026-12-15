@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="iso2.testing.p2.ValidacionAisladaTest" time="0.018" tests="32" errors="0" skipped="0" failures="0" flakes="0">
+  <properties/>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[1]" classname="iso2.testing.p2.ValidacionAisladaTest" time="0.0">
+    <system-out><![CDATA[VA01 | Validacion aislada | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[2]" classname="iso2.testing.p2.ValidacionAisladaTest" time="0.001">
+    <system-out><![CDATA[VA02 | Validacion aislada | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[3]" classname="iso2.testing.p2.ValidacionAisladaTest" time="0.0">
+    <system-out><![CDATA[VA03 | Validacion aislada | E2
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[4]" classname="iso2.testing.p2.ValidacionAisladaTest" time="0.0">
+    <system-out><![CDATA[VA04 | Validacion aislada | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[5]" classname="iso2.testing.p2.ValidacionAisladaTest" time="0.0">
+    <system-out><![CDATA[VA05 | Validacion aislada | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[6]" classname="iso2.testing.p2.ValidacionAisladaTest" time="0.0">
+    <system-out><![CDATA[VA06 | Validacion aislada | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[7]" classname="iso2.testing.p2.ValidacionAisladaTest" time="0.001">
+    <system-out><![CDATA[VA07 | Validacion aislada | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[8]" classname="iso2.testing.p2.ValidacionAisladaTest" time="0.0">
+    <system-out><![CDATA[VA08 | Validacion aislada | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[9]" classname="iso2.testing.p2.ValidacionAisladaTest" time="0.0">
+    <system-out><![CDATA[VA09 | Validacion aislada | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[10]" classname="iso2.testing.p2.ValidacionAisladaTest" time="0.0">
+    <system-out><![CDATA[VA10 | Validacion aislada | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[11]" classname="iso2.testing.p2.ValidacionAisladaTest" time="0.0">
+    <system-out><![CDATA[VA11 | Validacion aislada | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[12]" classname="iso2.testing.p2.ValidacionAisladaTest" time="0.001">
+    <system-out><![CDATA[VA12 | Validacion aislada | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[13]" classname="iso2.testing.p2.ValidacionAisladaTest" time="0.0">
+    <system-out><![CDATA[VA13 | Validacion aislada | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[14]" classname="iso2.testing.p2.ValidacionAisladaTest" time="0.0">
+    <system-out><![CDATA[VA14 | Validacion aislada | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[15]" classname="iso2.testing.p2.ValidacionAisladaTest" time="0.001">
+    <system-out><![CDATA[VA15 | Validacion aislada | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[16]" classname="iso2.testing.p2.ValidacionAisladaTest" time="0.0">
+    <system-out><![CDATA[VA16 | Validacion aislada | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[17]" classname="iso2.testing.p2.ValidacionAisladaTest" time="0.001">
+    <system-out><![CDATA[VA17 | Validacion aislada | E4
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[18]" classname="iso2.testing.p2.ValidacionAisladaTest" time="0.0">
+    <system-out><![CDATA[VA18 | Validacion aislada | E4
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[19]" classname="iso2.testing.p2.ValidacionAisladaTest" time="0.0">
+    <system-out><![CDATA[VA19 | Validacion aislada | E4
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[20]" classname="iso2.testing.p2.ValidacionAisladaTest" time="0.0">
+    <system-out><![CDATA[VA20 | Validacion aislada | E4
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[21]" classname="iso2.testing.p2.ValidacionAisladaTest" time="0.0">
+    <system-out><![CDATA[VA21 | Validacion aislada | E4
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[22]" classname="iso2.testing.p2.ValidacionAisladaTest" time="0.0">
+    <system-out><![CDATA[VA22 | Validacion aislada | E4
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[23]" classname="iso2.testing.p2.ValidacionAisladaTest" time="0.0">
+    <system-out><![CDATA[VA23 | Validacion aislada | E5
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[24]" classname="iso2.testing.p2.ValidacionAisladaTest" time="0.001">
+    <system-out><![CDATA[VA24 | Validacion aislada | E5
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[25]" classname="iso2.testing.p2.ValidacionAisladaTest" time="0.001">
+    <system-out><![CDATA[VA25 | Validacion aislada | E5
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[26]" classname="iso2.testing.p2.ValidacionAisladaTest" time="0.001">
+    <system-out><![CDATA[VA26 | Validacion aislada | E5
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[27]" classname="iso2.testing.p2.ValidacionAisladaTest" time="0.001">
+    <system-out><![CDATA[VA27 | Validacion aislada | E5
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[28]" classname="iso2.testing.p2.ValidacionAisladaTest" time="0.0">
+    <system-out><![CDATA[VA28 | Validacion aislada | E5
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[29]" classname="iso2.testing.p2.ValidacionAisladaTest" time="0.001">
+    <system-out><![CDATA[VA29 | Validacion aislada | E5
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[30]" classname="iso2.testing.p2.ValidacionAisladaTest" time="0.0">
+    <system-out><![CDATA[VA30 | Validacion aislada | E6
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[31]" classname="iso2.testing.p2.ValidacionAisladaTest" time="0.0">
+    <system-out><![CDATA[VA31 | Validacion aislada | E6
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[32]" classname="iso2.testing.p2.ValidacionAisladaTest" time="0.001">
+    <system-out><![CDATA[VA32 | Validacion aislada | E6
+]]></system-out>
+  </testcase>
+</testsuite>

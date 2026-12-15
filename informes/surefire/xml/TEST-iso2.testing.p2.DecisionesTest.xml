@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="iso2.testing.p2.DecisionesTest" time="0.519" tests="12" errors="0" skipped="0" failures="0" flakes="0">
+  <properties/>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[1]" classname="iso2.testing.p2.DecisionesTest" time="0.014">
+    <system-out><![CDATA[CD01 | Decisiones | RE
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[2]" classname="iso2.testing.p2.DecisionesTest" time="0.005">
+    <system-out><![CDATA[CD02 | Decisiones | E0
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[3]" classname="iso2.testing.p2.DecisionesTest" time="0.003">
+    <system-out><![CDATA[CD03 | Decisiones | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[4]" classname="iso2.testing.p2.DecisionesTest" time="0.002">
+    <system-out><![CDATA[CD04 | Decisiones | FN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[5]" classname="iso2.testing.p2.DecisionesTest" time="0.003">
+    <system-out><![CDATA[CD05 | Decisiones | IN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[6]" classname="iso2.testing.p2.DecisionesTest" time="0.002">
+    <system-out><![CDATA[CD06 | Decisiones | SB
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[7]" classname="iso2.testing.p2.DecisionesTest" time="0.002">
+    <system-out><![CDATA[CD07 | Decisiones | E1
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[8]" classname="iso2.testing.p2.DecisionesTest" time="0.005">
+    <system-out><![CDATA[CD08 | Decisiones | E2
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[9]" classname="iso2.testing.p2.DecisionesTest" time="0.002">
+    <system-out><![CDATA[CD09 | Decisiones | E3
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[10]" classname="iso2.testing.p2.DecisionesTest" time="0.004">
+    <system-out><![CDATA[CD10 | Decisiones | E4
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[11]" classname="iso2.testing.p2.DecisionesTest" time="0.002">
+    <system-out><![CDATA[CD11 | Decisiones | E5
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[12]" classname="iso2.testing.p2.DecisionesTest" time="0.001">
+    <system-out><![CDATA[CD12 | Decisiones | E6
+]]></system-out>
+  </testcase>
+</testsuite>

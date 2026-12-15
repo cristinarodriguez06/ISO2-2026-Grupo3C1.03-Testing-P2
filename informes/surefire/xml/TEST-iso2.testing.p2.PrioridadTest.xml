@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="iso2.testing.p2.PrioridadTest" time="0.009" tests="7" errors="0" skipped="0" failures="0" flakes="0">
+  <properties/>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[1]" classname="iso2.testing.p2.PrioridadTest" time="0.001">
+    <system-out><![CDATA[A01 | Prioridad | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[2]" classname="iso2.testing.p2.PrioridadTest" time="0.001">
+    <system-out><![CDATA[A02 | Prioridad | RE
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[3]" classname="iso2.testing.p2.PrioridadTest" time="0.001">
+    <system-out><![CDATA[A03 | Prioridad | FN
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[4]" classname="iso2.testing.p2.PrioridadTest" time="0.001">
+    <system-out><![CDATA[A04 | Prioridad | RE
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[5]" classname="iso2.testing.p2.PrioridadTest" time="0.001">
+    <system-out><![CDATA[A05 | Prioridad | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[6]" classname="iso2.testing.p2.PrioridadTest" time="0.0">
+    <system-out><![CDATA[A06 | Prioridad | EX
+]]></system-out>
+  </testcase>
+  <testcase name="compruebaResultadoEsperado(CasoBeca)[7]" classname="iso2.testing.p2.PrioridadTest" time="0.001">
+    <system-out><![CDATA[A07 | Prioridad | RE
+]]></system-out>
+  </testcase>
+</testsuite>
